@@ -5,4 +5,4 @@
 <p>- Console chess board updates every move</p>
 <p>- Win/loss round and point system</p>
 <p>- Error handling</p>
-<img width="978" height="557" alt="Chess" src="https://github.com/user-attachments/assets/a5d294f2-f115-4ea1-a7d8-1071919f912f" />
+<img width="976" height="561" alt="Chess" src="https://github.com/user-attachments/assets/e9783f71-1f53-43cb-b8d4-9bfe5ee3b07c" />
